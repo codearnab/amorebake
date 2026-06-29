@@ -1,0 +1,118 @@
+/* Design System Variables */
+:root {
+  /* Colors */
+  --color-primary: #D4AF37;       /* Royal Gold */
+  --color-primary-dark: #B3922E;  /* Dark Gold */
+  --color-primary-light: #E5C158; /* Light Gold */
+  --color-accent: #C5A880;        /* Warm Champagne */
+  
+  --color-bg-dark: #0F1115;       /* Obsidian Black */
+  --color-bg-deep: #082015;       /* Deep Emerald (Traditional Royal Bengal) */
+  --color-bg-card: #16191E;       /* Card Obsidian */
+  --color-bg-light: #FAF7F0;      /* Vintage Cream */
+  
+  --color-text-light: #FFFFFF;
+  --color-text-muted: #A0A5B0;
+  --color-text-dark: #1E2229;
+  --color-text-gold: #D4AF37;
+  
+  /* Fonts */
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Montserrat', sans-serif;
+  
+  /* Layout */
+  --header-height: 80px;
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: all 0.2s ease;
+  
+  /* Shadows */
+  --shadow-gold: 0 4px 20px rgba(212, 175, 55, 0.15);
+  --shadow-premium: 0 10px 30px rgba(0, 0, 0, 0.5);
+  --shadow-soft: 0 4px 15px rgba(0, 0, 0, 0.1);
+  
+  /* Borders */
+  --border-gold: 1px solid rgba(212, 175, 55, 0.25);
+  --border-gold-light: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+/* Base Styles & Resets */
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-light);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-dark);
+}
+
+/* Smooth Focus States */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+/* Utility CSS for Premium Look */
+.text-gold {
+  color: var(--color-primary) !important;
+}
+
+.font-serif {
+  font-family: var(--font-heading) !important;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #D4AF37 0%, #AA7C11 100%);
+}
+
+.glass-panel {
+  background: rgba(22, 25, 30, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: var(--border-gold-light);
+}
+
+.decorative-line {
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--color-primary) 50%, transparent 100%);
+  width: 150px;
+  margin: 1.5rem auto;
+  position: relative;
+}
+
+.decorative-line::after {
+  content: '👑';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--color-bg-dark);
+  padding: 0 10px;
+  font-size: 0.8rem;
+}

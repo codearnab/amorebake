@@ -1,0 +1,121 @@
+export const menuItems = [
+  {
+    id: "gondhoraj-shorba",
+    name: "Gondhoraj Lemon & Chicken Shorba",
+    description: "A fragrant, slow-simmered chicken soup infused with the zest of Bengal's signature Gondhoraj lime, ginger, and fresh cilantro.",
+    price: 12.00,
+    category: "Starters",
+    dietary: "Non-Veg",
+    tags: ["Signature", "Gluten-Free"],
+    image: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&q=80&w=600",
+    prepTime: "15 mins",
+    ingredients: ["Free-range chicken", "Gondhoraj lime zest", "Fresh ginger extract", "Coriander root broth", "White pepper"],
+    pairing: "Enjoyed best with a crisp Sauvignon Blanc."
+  },
+  {
+    id: "mochar-chop",
+    name: "Royal Mochar Chop",
+    description: "Crispy croquettes made from spiced banana flower florets, raisins, and roasted peanuts, served with a sharp mustard relish (Kasundi).",
+    price: 10.00,
+    category: "Starters",
+    dietary: "Vegetarian",
+    tags: ["Heritage", "Chef's Special"],
+    image: "https://images.unsplash.com/photo-1541518763669-27fef04b14ea?auto=format&fit=crop&q=80&w=600",
+    prepTime: "12 mins",
+    ingredients: ["Spiced banana flower", "Roasted peanuts", "Organic raisins", "Bengal spices", "Kasundi mustard dip"],
+    pairing: "Perfect with our Gondhoraj Mint Cooler."
+  },
+  {
+    id: "chingri-malai-curry",
+    name: "Golden Chingri Malai Curry",
+    description: "Jumbo tiger prawns simmered in a rich, velvety coconut milk gravy flavored with whole green cardamom, cinnamon, and a hint of ghee.",
+    price: 32.00,
+    category: "Mains",
+    dietary: "Non-Veg",
+    tags: ["Signature", "Gluten-Free"],
+    image: "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&q=80&w=600",
+    prepTime: "25 mins",
+    ingredients: ["Jumbo Tiger Prawns", "Fresh coconut milk extraction", "House-ground garam masala", "Pure cow ghee", "Green chilis"],
+    pairing: "Pairs beautifully with aged Basmati Gobindobhog rice."
+  },
+  {
+    id: "kosha-mangsho",
+    name: "Slow-Cooked Kosha Mangsho",
+    description: "Tender chunks of premium goat meat slow-cooked in a heavy iron wok with mustard oil, dark caramelized onions, ginger-garlic, and robust spices.",
+    price: 34.00,
+    category: "Mains",
+    dietary: "Non-Veg",
+    tags: ["Heritage", "Chef's Special"],
+    image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=600",
+    prepTime: "30 mins",
+    ingredients: ["Premium goat shoulder", "Mustard oil", "Caramelized onion paste", "In-house spice blend", "New potatoes"],
+    pairing: "Best accompanied by hot, fluffy Luchi (puffed bread) and a robust Cabernet Sauvignon."
+  },
+  {
+    id: "chanar-dalna",
+    name: "Artisanal Chanar Dalna",
+    description: "Delicate dumplings made from fresh cottage cheese and mashed potatoes, lightly fried and simmered in a fragrant cumin-ginger sauce.",
+    price: 24.00,
+    category: "Mains",
+    dietary: "Vegetarian",
+    tags: ["Gluten-Free"],
+    image: "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?auto=format&fit=crop&q=80&w=600",
+    prepTime: "20 mins",
+    ingredients: ["Fresh cottage cheese (chana)", "Cumin seeds", "Ginger paste", "Green cardamom", "Potato dumplings"],
+    pairing: "Steamed Jasmine Rice or Ghee Bhat."
+  },
+  {
+    id: "baked-mihidoan",
+    name: "Baked Mihidana with Rabri",
+    description: "Micro-fine chickpea flour pearls sweetened and baked with a layer of luxurious, slow-reduced rabri (condensed milk) and pistachios.",
+    price: 12.00,
+    category: "Desserts",
+    dietary: "Vegetarian",
+    tags: ["Signature"],
+    image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&q=80&w=600",
+    prepTime: "15 mins",
+    ingredients: ["Fine chickpea pearls", "Saffron infused sugar syrup", "Slow-cooked rabri", "Roasted pistachios", "Silver leaf (vark)"],
+    pairing: "Complimented by a shot of warm spiced Chai."
+  },
+  {
+    id: "bhapa-doi",
+    name: "Cardamom & Saffron Bhapa Doi",
+    description: "Silky, steamed sweet yogurt flavored with green cardamom pods and Kashmiri saffron threads, served chilled with fresh berries.",
+    price: 10.00,
+    category: "Desserts",
+    dietary: "Vegetarian",
+    tags: ["Gluten-Free", "Heritage"],
+    image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=600",
+    prepTime: "10 mins",
+    ingredients: ["Thick hung curd", "Condensed milk", "Kashmiri saffron threads", "Green cardamom", "Fresh blueberries & raspberries"],
+    pairing: "Perfect ending on its own."
+  },
+  {
+    id: "gondhoraj-julep",
+    name: "The Gondhoraj Mint Julep",
+    description: "A refreshing mocktail showcasing the prized Gondhoraj lime muddled with fresh garden mint leaves, organic cane sugar, and club soda.",
+    price: 8.00,
+    category: "Beverages",
+    dietary: "Vegan",
+    tags: ["Signature", "Gluten-Free"],
+    image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&q=80&w=600",
+    prepTime: "5 mins",
+    ingredients: ["Gondhoraj lime juice & rind", "Fresh garden mint", "Organic cane sugar", "Sparkling club soda", "Crushed ice"],
+    pairing: "Superb starter refresher."
+  },
+  {
+    id: "darjeeling-royal-brew",
+    name: "Imperial Darjeeling Brew",
+    description: "First-flush Muscatel Darjeeling tea, brewed to perfection and served in royal clay pots with caramelized ginger cookies.",
+    price: 7.00,
+    category: "Beverages",
+    dietary: "Vegan",
+    tags: ["Heritage", "Gluten-Free"],
+    image: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=600",
+    prepTime: "7 mins",
+    ingredients: ["First-flush Muscatel Darjeeling leaves", "Filtered spring water", "Honey (optional)", "Caramelized ginger cookies (on side)"],
+    pairing: "An afternoon refresher."
+  }
+];
+
+export const categories = ["All", "Starters", "Mains", "Desserts", "Beverages"];

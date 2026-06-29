@@ -1,0 +1,276 @@
+/* Import Custom Variables */
+@import './variables.css';
+
+/* Override Bootstrap Defaults */
+.container {
+  max-width: 1300px;
+}
+
+/* Custom Premium Buttons */
+.btn-gold {
+  background-color: var(--color-primary);
+  color: var(--color-bg-dark);
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.75rem 2rem;
+  border-radius: 0;
+  border: 1px solid var(--color-primary);
+  transition: var(--transition-smooth);
+}
+
+.btn-gold:hover, .btn-gold:focus {
+  background-color: transparent;
+  color: var(--color-primary);
+  box-shadow: var(--shadow-gold);
+}
+
+.btn-gold-outline {
+  background-color: transparent;
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.75rem 2rem;
+  border-radius: 0;
+  border: 1px solid var(--color-primary);
+  transition: var(--transition-smooth);
+}
+
+.btn-gold-outline:hover, .btn-gold-outline:focus {
+  background-color: var(--color-primary);
+  color: var(--color-bg-dark);
+  box-shadow: var(--shadow-gold);
+}
+
+/* Premium Form Styling */
+.form-control-premium {
+  background: rgba(22, 25, 30, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--color-text-light) !important;
+  border-radius: 0;
+  padding: 0.8rem 1.2rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+}
+
+.form-control-premium:focus {
+  background: rgba(22, 25, 30, 0.8);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.15);
+  outline: none;
+}
+
+.form-label-premium {
+  font-family: var(--font-body);
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+/* Section Header Styles */
+.section-subtitle {
+  font-family: var(--font-body);
+  font-weight: 500;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--color-text-light);
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2.2rem;
+  }
+}
+
+/* Page Banner (For secondary pages) */
+.page-banner {
+  height: 45vh;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.page-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, var(--color-bg-dark) 0%, rgba(15, 17, 21, 0.7) 100%);
+}
+
+.page-banner-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Card Hover Animations */
+.premium-card {
+  background: var(--color-bg-card);
+  border: var(--border-gold-light);
+  transition: var(--transition-smooth);
+  height: 100%;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.premium-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-gold);
+}
+
+/* Lazy Loaded Image Styles to Prevent Layout Shift */
+.img-lazy-wrapper {
+  background: #1d2128;
+  position: relative;
+  overflow: hidden;
+}
+
+.img-lazy-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.04), transparent);
+  transform: translateX(-100%);
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Fade-in Animation */
+.fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Premium Link & Text Hovers */
+.hover-gold {
+  transition: var(--transition-fast);
+}
+
+.hover-gold:hover {
+  color: var(--color-primary) !important;
+}
+
+.hover-underline {
+  position: relative;
+}
+
+.hover-underline::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--color-primary);
+  transition: var(--transition-smooth);
+}
+
+.hover-underline:hover::after {
+  width: 100%;
+}
+
+.hover-gold-border:hover {
+  border-color: var(--color-primary) !important;
+  box-shadow: var(--shadow-gold);
+}
+
+/* Active Navlink Indicator */
+.navbar-nav .nav-link {
+  padding-bottom: 8px !important;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--color-primary);
+  transform: scaleX(0);
+  transform-origin: bottom right;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.navbar-nav .nav-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+.navbar-nav .nav-link.text-gold::after {
+  transform: scaleX(1);
+  background-color: var(--color-primary);
+}
+
+/* Accessibility & Legibility Contrast Overrides */
+.text-muted {
+  color: var(--color-text-muted) !important;
+}
+
+.text-white-50 {
+  color: rgba(255, 255, 255, 0.65) !important;
+}
+
+/* Legible Placeholders inside inputs */
+.form-control-premium::placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+  opacity: 1;
+}
+
+.form-control-premium::-webkit-input-placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+.form-control-premium::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+  opacity: 1;
+}
+
+.form-control-premium:-ms-input-placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+
+
